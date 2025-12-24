@@ -1,0 +1,10 @@
+data/raw/titanic.tgz
+data/raw/titanic/
+data/raw/source.json
+data/processed/
+runs/
+__pycache__/
+.venv/
+.env
+*.pyc
+submission.csv
